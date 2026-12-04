@@ -1,36 +1,37 @@
 # httpsmurphy.co.uk
 
-Personal link-in-bio page. Single static `index.html` — no build step, no dependencies, edit by hand and push.
+Murphy's public site. Plain HTML, CSS and JS: no build step, nothing to install.
 
-## Edit
+## Pages
 
-Open `index.html`. Sections are clearly marked (Tools / Bots / Cook Groups). Each link is an `<a class="link">` block with an emoji, name, and one-line sub. Add/remove/reorder freely.
+| File | What it is |
+|---|---|
+| `index.html` | Home |
+| `setup.html` | What I run: bots, cook groups, servers, proxies, cards (list is `ITEMS` in the file) |
+| `cards.html` | Card hit rates for Pokémon Center UK (`CARDS` and `AS_OF` in the file) |
+| `drops.html` | Drop history for Pokémon Center and five UK retailers |
+| `aco.html` | Murph ACO page |
+| `terminal.html` | Old terminal-style version. Not in the menu |
 
-Colour tweaks are at the top in `:root { --accent: #ff8a2b; ... }`.
+Shared bits: `assets/site.js` (menu, footer, light/dark), `assets/site.css`, `assets/v2.css`.
 
-## Deploy
+## Data, updated by hand
 
-Two equally good options. Both free.
+- `assets/drops-data.js`: Pokémon Center UK drops. Format is in the first two lines.
+- `assets/retail-data.js`: John Lewis, Very, Asda, Hamleys, Miniso.
 
-### A) Cloudflare Pages (already where your domain lives)
-
-1. Push this folder to a GitHub repo (`gh repo create httpsmurphy/site --public --source=. --push`)
-2. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick the repo
-3. **Build command:** _(leave blank)_
-4. **Output directory:** _(leave blank — root)_
-5. Deploy. You'll get a `*.pages.dev` URL within ~30s.
-6. Pages → your project → Custom domains → Add `httpsmurphy.co.uk`. Cloudflare auto-creates the DNS record since the domain's on Cloudflare.
-
-### B) Vercel
-
-1. Push to GitHub as above
-2. https://vercel.com/new → import the repo → Deploy (no config needed)
-3. Project Settings → Domains → Add `httpsmurphy.co.uk`
-4. Cloudflare DNS dashboard → add the CNAME/A record Vercel gives you (toggle the orange cloud OFF for the domain, set to "DNS only")
-
-## Local preview
+## Preview
 
 ```bash
 python3 -m http.server 8000
-# open http://localhost:8000
 ```
+
+Then open http://localhost:8000.
+
+## Going live
+
+Hosted on Cloudflare Pages. A push to `main` is live in about a minute.
+
+Work on `redesign`, check it locally, then merge `redesign` into `main` and push.
+
+This repo is public: no keys, passwords or member details in it.
