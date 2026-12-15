@@ -1,7 +1,9 @@
 // Retailer drop history, read from public restock monitors. Times are UK time, taken from the first alert of the day.
 // One drop per line: date|first alert|products seen|product~price;...   (newest first)
 window.RETAIL = {
-  jl: `2026-11-13|05:01|11|Delta Reign Booster Box~154.44;Mega Forces Tin~21.99;30th Celebration Ultra Premium Collection (Night)~169.99;30th Celebration Figure Collection Mewtwo~29.99
+  jl: `2026-12-14|05:04|13|30th Celebration Ditto Premium Collection~39.99;30th Celebration Battle Deck~19.99;30th Celebration Ultra Premium Collection (Night)~169.99;30th Celebration Ultra Premium Collection~169.99;30th Celebration Figure Collection Mewtwo~29.99
+2026-12-10|11:38|1|30th Celebration Ditto Premium Collection~39.99
+2026-11-13|05:01|11|Delta Reign Booster Box~154.44;Mega Forces Tin~21.99;30th Celebration Ultra Premium Collection (Night)~169.99;30th Celebration Figure Collection Mewtwo~29.99
 2026-10-31|20:27|1|30th Celebration Battle Deck~19.99
 2026-10-23|05:01|6|30th Celebration Mini Tin~12.99;30th Celebration Booster Bundle~24.99;30th Celebration Tech Sticker Collection~16.99;30th Celebration Greninja ex Box~21.99
 2026-10-09|05:01|12|Ascended Heroes Tech Sticker and Promo Card Collection~16.99
@@ -31,7 +33,8 @@ window.RETAIL = {
 2025-11-18|06:00|6|Phantasmal Flames Booster Display;Phantasmal Flames Elite Trainer Box~49.99;Mega Kangaskhan ex Box~21.99
 2025-11-14|00:48|4|Mega Evolution Gardevoir Elite Trainer Box;Phantasmal Flames Elite Trainer Box~49.99;Phantasmal Flames Booster Display
 2025-07-29|07:22|1|Black Bolt & White Flare Unova Mini Tin`,
-  very: `2026-12-02|06:15|16|30th Celebration Ultra Premium Collection (Day)~169.99;Prismatic Evolutions Elite Trainer Box~49.99;Delta Reign Elite Trainer Box~49.99;Delta Reign Booster Box~154.99;30th Celebration Booster Bundle~24.99
+  very: `2026-12-08|06:14|25|Mega Forces Tin (Dragonite)~21.99;Pitch Black Booster Box~154.44;Mega Forces Tin (Zeraora)~21.99;30th Celebration Battle Deck~19.99;Delta Reign Booster Box~154.99
+2026-12-02|06:15|16|30th Celebration Ultra Premium Collection (Day)~169.99;Prismatic Evolutions Elite Trainer Box~49.99;Delta Reign Elite Trainer Box~49.99;Delta Reign Booster Box~154.99;30th Celebration Booster Bundle~24.99
 2026-11-17|06:13|15|30th Celebration Ultra Premium Collection (Night)~169.99;Delta Reign Elite Trainer Box~49.99;Delta Reign Booster Box~154.99;Pitch Black Booster Box~154.44;30th Celebration Booster Bundle~24.99
 2026-11-12|06:15|11|30th Celebration Ultra Premium Collection (Night)~169.99;Delta Reign Elite Trainer Box~49.99;Delta Reign Booster Box~154.99;30th Celebration Booster Bundle~24.99;Mega Greninja ex Premium Collection~39.99
 2026-11-10|06:41|12|Phantasmal Flames Elite Trainer Box~49.99;30th Celebration Booster Bundle~24.99;30th Celebration Mini Tin (Mewtwo)~12.99;30th Celebration Battle Deck~19.99;30th Celebration Mini Tin (Pikachu, Night)~12.99
@@ -113,7 +116,8 @@ window.RETAIL = {
 2025-12-01|11:25|5|Black Bolt & White Flare Mini Tins
 2025-11-07|03:50|10|Black Bolt & White Flare Mini Tins;Black Bolt Elite Trainer Box (Zekrom)
 2025-11-06|03:20|8|Black Bolt & White Flare Mini Tins`,
-  hamleys: `2026-12-04|05:53|6|30th Celebration Elite Trainer Box~49.99;30th Celebration Ultra Premium Collection (Day)~169.99;Delta Reign Elite Trainer Box~49.99;30th Celebration Ditto Premium Collection~39.99;30th Celebration Booster Bundle~24.99
+  hamleys: `2026-12-11|04:54|3|Delta Reign Booster Pack~4.99;30th Celebration Ditto Premium Collection~39.99;30th Celebration Elite Trainer Box~49.99
+2026-12-04|05:53|6|30th Celebration Elite Trainer Box~49.99;30th Celebration Ultra Premium Collection (Day)~169.99;Delta Reign Elite Trainer Box~49.99;30th Celebration Ditto Premium Collection~39.99;30th Celebration Booster Bundle~24.99
 2026-12-01|05:53|6|30th Celebration Ultra Premium Collection (Day)~169.99;30th Celebration Ultra Premium Collection (Night)~169.99;Delta Reign Elite Trainer Box~49.99;30th Celebration Ditto Premium Collection~39.99;30th Celebration Booster Bundle~24.99
 2026-11-24|07:17|1|30th Celebration Ultra Premium Collection (Night)~169.99
 2026-11-13|06:59|3|30th Celebration Ultra Premium Collection (Night)~169.99;30th Celebration Booster Bundle~24.99;30th Celebration Mini Tin~13.99
@@ -158,7 +162,10 @@ window.RETAIL = {
 2026-01-30|04:58|3|Pokémon Day 2026 Collection;Mega Charizard ex Tin;Ascended Heroes Collection
 2025-10-30|07:00|3|Mega Evolution Elite Trainer Box (Lucario)~49.99;Mini Portfolio~5.99;Dragapult ex League Battle Deck
 2025-10-28|05:48|9|Mega Evolution Elite Trainer Box (Gardevoir)~49.99;Mega Evolution Booster Pack~4.29`,
-  miniso: `2026-11-18|06:28|5|30th Celebration Ultra Premium Collection (Night)~189.99;30th Celebration Booster Bundle~29.99;30th Celebration Mewtwo Figure Collection~32.99;30th Celebration Tech Sticker Collection~21.99;30th Celebration Mini Tin~16.99
+  miniso: `2026-11-26|04:45|2|Mega Forces Tin~29.99;30th Celebration Battle Deck~21.99
+2026-11-25|05:16|1|30th Celebration Battle Deck~21.99
+2026-11-19|07:21|2|30th Celebration Tech Sticker Collection~21.99;Delta Reign Booster Pack~5.99
+2026-11-18|06:28|5|30th Celebration Ultra Premium Collection (Night)~189.99;30th Celebration Booster Bundle~29.99;30th Celebration Mewtwo Figure Collection~32.99;30th Celebration Tech Sticker Collection~21.99;30th Celebration Mini Tin~16.99
 2026-11-13|06:10|3|30th Celebration Tech Sticker Collection~21.99;Mega Evolution 2-Pack Blister (Zarude)~12.99;Destined Rivals Elite Trainer Box~64.99
 2026-11-12|06:20|2|30th Celebration Ultra Premium Collection (Night)~189.99;30th Celebration Battle Deck~21.99
 2026-10-28|07:31|4|Mega Evolution 2-Pack Blister (Zarude)~12.99;Destined Rivals Elite Trainer Box~64.99;Mega Zygarde ex Premium Collection~59.99;Ascended Heroes Premium Poster Collection~66.99
